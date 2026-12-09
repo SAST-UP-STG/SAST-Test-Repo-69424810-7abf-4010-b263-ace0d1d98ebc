@@ -29,7 +29,7 @@
     "enableRemediation": false,
     "enableSecretsScan": false,
     "incrementalScan": false,
-    "enableAgenticScan": false,
+    "enableAgenticScan": true,
     "snippetSize": 0,
     "baseBranches": []
   }
